@@ -10,6 +10,7 @@
 
 1. Download 3rd party sound set
 2. Put the folder included inside into the 'Sounds' folder
+3. Run the program and select the soundset from the dropdown and then press the "Set Folder" Button to test whether it works properly
 
 # How to install new version
 
