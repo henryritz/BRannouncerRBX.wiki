@@ -28,10 +28,14 @@
 
 3. Put the rest of the sound files in their corresponding folders
 
-Stations go in stations
+Stations go in stations  
+
 Destinations go in dest
+
 Operators go in operators
+
 Extra sound files go in extra
+
 
 4. Put the folder with the same name as your sound set into the 'Sounds' folder.
 
