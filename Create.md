@@ -8,7 +8,8 @@
 │       ├───extra
 │       ├───info
 │       ├───operators
-│       └───stations
+|       ├───stations       
+│       └───defaults.txt       
 └───UI
 ```
 
@@ -36,7 +37,10 @@ Operators go in operators
 
 Extra sound files go in extra
 
+4. Set up defaults.txt This should be a text file shown above in the folders. It MUST have the file name "defaults.txt". It MUST include a json dictionary with the following keys and the variable type in brackets: MainStations (list), Operator (string), Station (string), Destination (string), Origin (string), Keybinds (List in the form ["a", "b", "c"] where a & b are door keybinds and c is the extras keybind. An example of a defaults.txt file can be found in the base sound folder that came with the software if you need help creating your own.)
 
-4. Put the folder with the same name as your sound set into the 'Sounds' folder.
+5. Put the folder with the same name as your sound set into the 'Sounds' folder.
 
-5. Run the program and select your soundset from the dropdown and then press the "Set Folder" Button to test whether it works properly
+6. Run the program and select your soundset from the dropdown
+
+7. Success
